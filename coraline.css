@@ -1,0 +1,38 @@
+#container{
+     margin: 0 auto; /*centralizar na página*/
+     align-items: center;
+     text-align: center;
+} 
+      body {
+        background: url("..//coraline.gif");
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+      ;
+      }
+
+      #detalhes {
+        justify-content: center;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.664);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        border-radius: 12px;
+        max-width: 900px;
+        width: 100%;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 24px;
+        color: aliceblue;
+      }
+
+      a.botao {
+        padding: 10px 20px;
+        background: rgb(62, 0, 177);
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial;
+        display: inline-block;
+        margin: 10px;
+    
+      }

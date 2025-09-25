@@ -1,0 +1,85 @@
+#container{
+    max-width: 1300px;
+    margin:0 auto; /*centralizar na página*/
+    padding: 20px;
+}
+@font-face{
+    font-family: Coraline;
+    src:url("Coraline\'s\ Cat.otf");
+}
+
+body {
+background-image: url("..//painel-150x1-coraline-painel.png");
+background-size: cover;
+
+}
+
+
+#titulo{
+    background-color: rgb(252, 252, 86);
+    font-size: 3em;
+    text-align: center;
+    font-family: Coraline;
+    
+   /* margin-bottom: 20px; */
+    font-size: 35px;
+}
+#conteudo{
+    /*background-color:blanchedalmond;*/
+    display: flex;
+    justify-content:space-around;
+    margin-bottom: 6px;
+    flex-wrap: wrap; /*adequação de acordo com a tela do dispositivo usado*/
+}
+#botoes{
+    background-color:rgb(28, 8, 177);
+    display: grid;
+    /*grid-template-columns: 1fr 1fr 1fr 1fr;*/ /*colunas normais*/
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); /*coluna responsivas*/
+    justify-items: center;
+    padding: 10px; /*espaço interno*/
+    gap: 10px; /*espaço entre botoes com a tela não maximizada*/
+    margin-bottom: 20px;
+
+
+}
+#informacoes{
+    background-color:rgb(252, 252, 86);
+    display: grid;
+    /*grid-template-columns: 1fr 1fr 1fr 1fr;*/ /*colunas normais*/
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); /*coluna responsivas*/
+    justify-items: center;
+    padding: 10px; /*espaço interno*/
+    gap: 10px; /*espaço entre botoes com a tela não maximizada*/
+    margin-bottom: 20px;
+
+
+}
+.img_index{
+    width:360px; /*largura*/
+    height:230px;/*altura*/
+    border-radius: 40px; /*arredondamento da imagem*/
+}
+.img_index:hover{
+    transform: scale(1.09);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.683);
+}
+#detalhes{
+    max-width: 1300px;
+    height: 130px;
+    background-color: rgb(28, 8, 177);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(252, 252, 86);
+    font-size: 20px;
+    text-transform: uppercase;
+}
+     .descricao {
+  font-size: 24px;
+  margin: 20px;
+  color: rgb(255, 255, 255); 
+        
+}
